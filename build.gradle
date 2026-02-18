@@ -1,33 +1,15 @@
 plugins {
     id 'java'
 }
+project.ext.modID = "bokeher.itemdiscoverytooltip"
+project.ext.modName = "Item Discovery Tooltip"
+project.ext.modVersion = "1.0"
+project.ext.gameVersion = "1.1.1"
+project.ext.modDescription = "Adds tooltips to items that haven't been acquired by the player"
+project.ext.author = "Bokeher"
 
-// Change the values below this to your mods values
-// To change the project name, edit the settings.gradle file
+project.ext.clientside = true
 
-project.ext.modID = "fair.examplemod" // The unique id of your mod. Must be all lowercase and cannot use special characters.
-project.ext.modName = "Example Mod" // The display name of your mod.
-project.ext.modVersion = "1.0" // Your current builds version. Must follow the xx.xx... format.
-project.ext.gameVersion = "1.1.1" // The target game version.
-project.ext.modDescription = "Just an example mod" // Short description of what your mod is.
-project.ext.author = "Fair" // Your name
-
-/**
- * When setting clientside to true, it means servers do not need this mod for clients to connect and vice versa.
- * IMPORTANT: If you set this to true, make sure that your mod does not add any content or do anything
- * that could cause clients and servers to desync. This includes registering any items, objects, tiles, packets etc.
- */
-project.ext.clientside = false
-
-/**
- * The other mod dependencies of this mod
- * Dependencies define the default load order of mods
- * Uncomment and configure these if your mod has dependencies
- */
-//project.ext.modDependencies = ["other.modid1", "other.modid2"]
-//project.ext.modOptionalDependencies = ["optional.modid1", "optional.modid2"]
-
-// The path to the games install directory
 def gameDirectory = "C:/Program Files (x86)/Steam/steamapps/common/Necesse"
 
 // =================================================
@@ -66,11 +48,6 @@ dependencies {
     implementation files(gameDirectory + "/Necesse.jar")
     implementation fileTree(gameDirectory + "/lib/")
     implementation fileTree("./mods/") // Add all mods located in local mods folder
-
-    // Add any third party library dependencies here. Remember to use libDepends, so that they will be added to your jar on build
-    // These are some examples:
-//    libDepends group: 'com.google.guava', name: 'guava', version: '31.1-jre'
-//    libDepends files("path/to/library/jar.jar")
 }
 
 task createAppID {
@@ -100,7 +77,7 @@ task createModInfoFile(type: JavaExec) {
             "-dependencies", project.ext.has("modDependencies") ? "[" + project.ext.modDependencies.join(", ") + "]" : "",
             "-optionalDependencies", project.ext.has("modOptionalDependencies") ? "[" + project.ext.modOptionalDependencies.join(", ") + "]" : ""
 }
-// Makes compiling also create mod info file
+
 classes.dependsOn("createModInfoFile")
 
 task preAntialiasTextures(type: JavaExec) {
