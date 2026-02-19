@@ -1,4 +1,4 @@
-package itemdiscoverytooltip;
+package notobtainedtooltip;
 
 import necesse.engine.GlobalData;
 import necesse.engine.modLoader.annotations.ModMethodPatch;
@@ -13,7 +13,7 @@ import net.bytebuddy.asm.Advice;
         name = "getTooltips",
         arguments = {InventoryItem.class, PlayerMob.class, necesse.engine.util.GameBlackboard.class}
 )
-public class ItemDiscoveryTooltipPatch {
+public class NotObtainedTooltipPatch {
 
     @Advice.OnMethodExit
     static void onExit(

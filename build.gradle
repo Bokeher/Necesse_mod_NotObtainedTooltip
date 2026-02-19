@@ -1,11 +1,11 @@
 plugins {
     id 'java'
 }
-project.ext.modID = "bokeher.itemdiscoverytooltip"
-project.ext.modName = "Item Discovery Tooltip"
+project.ext.modID = "bokeher.notobtainedtooltip"
+project.ext.modName = "Not Obtained Tooltip"
 project.ext.modVersion = "1.0"
 project.ext.gameVersion = "1.1.1"
-project.ext.modDescription = "Adds tooltips to items that haven't been acquired by the player"
+project.ext.modDescription = "Adds 'Not obtained' tooltip to items that haven't been obtained. Created for the 'Complete Collector' achievement."
 project.ext.author = "Bokeher"
 
 project.ext.clientside = true
