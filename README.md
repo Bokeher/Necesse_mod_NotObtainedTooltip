@@ -7,3 +7,5 @@ Adds **'Not obtained'** tooltip to items that have not yet been acquired by the 
 Designed to help with the **"Complete Collector"** achievement.
 
 Published on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3669476520)
+
+Support me on [Ko-fi](https://ko-fi.com/bokeher)

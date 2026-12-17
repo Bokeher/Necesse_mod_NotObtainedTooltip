@@ -3,8 +3,8 @@ plugins {
 }
 project.ext.modID = "bokeher.notobtainedtooltip"
 project.ext.modName = "Not Obtained Tooltip"
-project.ext.modVersion = "1.0"
-project.ext.gameVersion = "1.3.0"
+project.ext.modVersion = "1.0.2"
+project.ext.gameVersion = "1.4.1"
 project.ext.modDescription = "Adds 'Not obtained' tooltip to items that haven't been obtained. Created for the 'Complete Collector' achievement."
 project.ext.author = "Bokeher"
 
